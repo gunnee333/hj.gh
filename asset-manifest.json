@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/hj.gh/static/css/main.a1a28019.css",
-    "main.js": "/hj.gh/static/js/main.d22c226e.js",
+    "main.js": "/hj.gh/static/js/main.ae9175d7.js",
     "static/js/206.767f7d28.chunk.js": "/hj.gh/static/js/206.767f7d28.chunk.js",
     "static/media/garland.png": "/hj.gh/static/media/garland.7b6a1264e2d756d5663c.png",
     "static/media/shuttle_bus_3.webp": "/hj.gh/static/media/shuttle_bus_3.56df2f497fdad381220a.webp",
@@ -87,6 +87,6 @@
   },
   "entrypoints": [
     "static/css/main.a1a28019.css",
-    "static/js/main.d22c226e.js"
+    "static/js/main.ae9175d7.js"
   ]
 }
