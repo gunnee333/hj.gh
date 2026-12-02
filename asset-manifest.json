@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/hj.gh/static/css/main.69d00945.css",
-    "main.js": "/hj.gh/static/js/main.07dea20a.js",
+    "main.css": "/hj.gh/static/css/main.ced09931.css",
+    "main.js": "/hj.gh/static/js/main.83b541c9.js",
     "static/js/206.767f7d28.chunk.js": "/hj.gh/static/js/206.767f7d28.chunk.js",
     "static/media/garland.png": "/hj.gh/static/media/garland.7b6a1264e2d756d5663c.png",
     "static/media/shuttle_bus_3.webp": "/hj.gh/static/media/shuttle_bus_3.56df2f497fdad381220a.webp",
@@ -86,7 +86,7 @@
     "index.html": "/hj.gh/index.html"
   },
   "entrypoints": [
-    "static/css/main.69d00945.css",
-    "static/js/main.07dea20a.js"
+    "static/css/main.ced09931.css",
+    "static/js/main.83b541c9.js"
   ]
 }
